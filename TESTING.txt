@@ -1,0 +1,83 @@
+ADAPTIVE RAG V12  /  TESTING
+
+For the live local model check, follow START-HERE.txt. Turn off Ollama
+fallback before checking document retrieval against the question bank.
+The v9 sample results in the guide are historical.
+
+This combined download includes your aptitude PDF, poster and question
+bank. Keep this folder and your reports private.
+
+1. Open the folder containing start-app.bat and RUN-TESTS.bat. First
+   launch the app once with .\start-app.bat and wait for
+   the browser to open. Stop the running app with Ctrl+C before testing.
+2. Double-click RUN-TESTS.bat or use the following PowerShell commands.
+
+   Set-Location -LiteralPath 'D:\downlods\RAG-v12-Local'
+   .\RUN-TESTS.bat
+
+3. Wait for all seven stages. The report opens in your default browser.
+   To reopen it, use reports, then the latest dated folder, then report.html.
+   Under Run results, choose Review citation gaps. Expand a result for
+   the returned passages and answer. Open the original source to judge it.
+
+The automated run uses a temporary copy of the backend source, tests and
+sample corpus. It does not load the app's saved chats, uploads, votes,
+or .env file. It needs no API key.
+The Python environment and model cache are shared with your existing installation.
+The launcher installs missing development requirements with pip. MiniLM
+may download on first use. Once dependencies and MiniLM are cached, you
+can disconnect from the internet for a fully offline run. The launcher
+tests use localhost. The application disables optional telemetry, but
+third-party libraries may still attempt network connections.
+
+TRY IN CHAT
+
+Open TEST-GUIDE.html in Edge or another browser. It includes 34 checks,
+230 copyable questions, expected evidence and a reference run from Linux.
+Your own run opens in a separate report and never replaces this example.
+
+Use .\start-app.bat in the v12 project terminal. In Documents,
+upload the aptitude PDF and the WEBP from test-files. Do not upload JSONL,
+the guide or any report into the chatbot. Add the other TXT and PDF sample
+files when prompted. Wait for indexing. Use All documents to select the requested
+files. In the 230-question bank, use only the aptitude PDF and the poster.
+The numbered chat sequence T10-T15 tests memory, including after restart.
+
+The guide can remember your own marks and notes in this browser when local
+storage is available. Use Export my checks to keep a JSON copy. Click
+the selected rating again to undo it. Marks in the guide do not train
+the app. Manual uploads, saved contexts and ratings inside the chatbot
+do affect your real workspace. Remove only test items when you are done.
+
+The last four checks exercise local fallback and the interface. Use
+START-OLLAMA.bat and choose atlas.txt under All documents for those tests.
+A live model response needs a separate accuracy review.
+
+WHAT THE REPORT MEASURES
+
+- Backend tests cover v12 functions, error handling and simulated providers.
+- 230 retrieval questions use the original two files and the reference
+  chunk boundaries. The five raw hybrid hits have no chat history. The
+  final citations can use prior turns. Each result includes the source
+  question, expected text and actual answer for manual review.
+- 41 PDF checks test values and page references in your specific edition.
+- 23 API scenarios reproduce chat issues, memory, feedback and scope.
+- 24 synthetic cases check similar names, wrong sources and missing facts.
+- 90 ticket questions use a 500-row CSV with empty and missing values.
+- 35 synthetic questions compare six methods. See the comparison folder.
+
+Completed means the testing stage ran successfully. It does not mean every
+answer was correct. Check for extra passages, incorrect claims, ambiguous
+questions and cases where a required source was missed. Verification is
+especially important for scanned text, visuals and multi-step questions.
+
+TROUBLESHOOTING
+
+If Windows cannot find the batch file, open the extracted folder containing
+RUN-TESTS.bat. Check the path with Get-ChildItem. The v12 project folder must
+contain start-app.bat and backend\tests\test_workspace.py.
+If a model is unavailable, reconnect for the first download. The benchmark
+requires MiniLM and will not silently use the weaker fallback model.
+If a stage fails, open its log beside report.html. Keep the original file
+names and documents in test-files unchanged. Re-extract the kit to restore
+a missing source. The optional image caption model is used only if cached.

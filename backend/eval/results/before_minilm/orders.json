@@ -1,0 +1,164 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "seed": 731,
+  "rows": 500,
+  "chunks": 53,
+  "per_category": 30,
+  "correct": {
+    "present": 30,
+    "empty": 0,
+    "missing": 30
+  },
+  "errors": [
+    {
+      "question": "What is the amount for ticket TR-1264?",
+      "expected": "abstain",
+      "answer": "Row 250: Ticket: TR-1264; Location: Bin-59. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1199?",
+      "expected": "abstain",
+      "answer": "Row 13: Ticket: TR-1199; Location: Bin-92. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1272?",
+      "expected": "abstain",
+      "answer": "Row 323: Ticket: TR-1272; Location: Bin-95. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1062?",
+      "expected": "abstain",
+      "answer": "Row 214: Ticket: TR-1062; Location: Bin-94. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1351?",
+      "expected": "abstain",
+      "answer": "Row 438: Ticket: TR-1351; Location: Bin-98. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1336?",
+      "expected": "abstain",
+      "answer": "Row 137: Ticket: TR-1336; Location: Bin-97. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1240?",
+      "expected": "abstain",
+      "answer": "Row 300: Ticket: TR-1240; Location: Bin-60. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1165?",
+      "expected": "abstain",
+      "answer": "Row 443: Ticket: TR-1165; Location: Bin-80. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1308?",
+      "expected": "abstain",
+      "answer": "Row 375: Ticket: TR-1308; Location: Bin-77. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1130?",
+      "expected": "abstain",
+      "answer": "Row 234: Ticket: TR-1130; Location: Bin-89. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1225?",
+      "expected": "abstain",
+      "answer": "Row 478: Ticket: TR-1225; Location: Bin-61. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1100?",
+      "expected": "abstain",
+      "answer": "Row 40: Ticket: TR-1100; Location: Bin-68. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1081?",
+      "expected": "abstain",
+      "answer": "Row 75: Ticket: TR-1081; Location: Bin-57. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1140?",
+      "expected": "abstain",
+      "answer": "Row 220: Ticket: TR-1140; Location: Bin-73. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1219?",
+      "expected": "abstain",
+      "answer": "Row 380: Ticket: TR-1219; Location: Bin-79. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1316?",
+      "expected": "abstain",
+      "answer": "Row 94: Ticket: TR-1316; Location: Bin-61. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1475?",
+      "expected": "abstain",
+      "answer": "Row 108: Ticket: TR-1475; Location: Bin-93. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1286?",
+      "expected": "abstain",
+      "answer": "Row 141: Ticket: TR-1286; Location: Bin-95. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1055?",
+      "expected": "abstain",
+      "answer": "Row 413: Ticket: TR-1055; Location: Bin-95. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1143?",
+      "expected": "abstain",
+      "answer": "Row 187: Ticket: TR-1143; Location: Bin-74. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1154?",
+      "expected": "abstain",
+      "answer": "Row 2: Ticket: TR-1154; Location: Bin-55. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1095?",
+      "expected": "abstain",
+      "answer": "Row 391: Ticket: TR-1095; Location: Bin-69. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1054?",
+      "expected": "abstain",
+      "answer": "Row 363: Ticket: TR-1054; Location: Bin-67. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1000?",
+      "expected": "abstain",
+      "answer": "Row 65: Ticket: TR-1000; Location: Bin-94. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1499?",
+      "expected": "abstain",
+      "answer": "Row 156: Ticket: TR-1499; Location: Bin-76. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1011?",
+      "expected": "abstain",
+      "answer": "Row 394: Ticket: TR-1011; Location: Bin-63. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1292?",
+      "expected": "abstain",
+      "answer": "Row 23: Ticket: TR-1292; Location: Bin-73. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1433?",
+      "expected": "abstain",
+      "answer": "Row 204: Ticket: TR-1433; Location: Bin-63. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1300?",
+      "expected": "abstain",
+      "answer": "Row 70: Ticket: TR-1300; Location: Bin-94. [[1]]"
+    },
+    {
+      "question": "What is the amount for ticket TR-1089?",
+      "expected": "abstain",
+      "answer": "Row 329: Ticket: TR-1089; Location: Bin-64. [[1]]"
+    }
+  ]
+}

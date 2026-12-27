@@ -1,0 +1,13 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "seed": 731,
+  "rows": 500,
+  "chunks": 53,
+  "per_category": 30,
+  "correct": {
+    "present": 30,
+    "empty": 30,
+    "missing": 30
+  },
+  "errors": []
+}

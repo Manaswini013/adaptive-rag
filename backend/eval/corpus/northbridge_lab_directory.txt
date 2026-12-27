@@ -1,0 +1,13 @@
+Northbridge Marine Laboratory staff and partner notes, updated January 2024.
+
+Dr. Mira Okafor is a senior scientist at the Northbridge Marine Laboratory. She studies the effects of underwater noise on marine mammals and has led several long-term acoustic monitoring programmes. Before joining the laboratory she worked for eight years as a research engineer in Lagos.
+
+The Northbridge Marine Laboratory is located in Tromsø, Norway, on the eastern shore of the island of Tromsøya. It operates two research vessels and a small workshop for building and repairing buoys.
+
+Dr. Tomas Lindqvist is the head of bioacoustics at the Northbridge Marine Laboratory. He supervises all annotation work and maintains the reference library of marine mammal sounds that is used for training classifiers.
+
+The Kestrel Array was designed by Priya Raman, a hardware engineer at Vantage Instruments. Vantage Instruments is based in Pune, India, and specialises in low-power hydrophone electronics for research customers.
+
+Priya Raman also designed the waterproof connector system that the laboratory now uses on every buoy. The connector can be replaced at sea in under five minutes, which shortens service visits.
+
+Visitors to the laboratory must register at the front desk and wear a visitor badge at all times. The library is open to staff on weekdays from 08:00 to 16:00.

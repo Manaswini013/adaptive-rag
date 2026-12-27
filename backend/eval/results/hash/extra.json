@@ -1,0 +1,350 @@
+{
+  "model": "fallback/hashing-ngram-384-v1",
+  "correct": 24,
+  "total": 24,
+  "cases": [
+    {
+      "question": "What does rule RX-21 say about returns?",
+      "expected": [
+        "30 days"
+      ],
+      "forbidden": [
+        "90 days"
+      ],
+      "scope": null,
+      "correct": true,
+      "abstained": false,
+      "answer": "Rule RX-21 permits returns within 30 days. [[1]]",
+      "citations": [
+        "returns.md"
+      ]
+    },
+    {
+      "question": "What is the processing fee under rule RX-210?",
+      "expected": [
+        "45 euros"
+      ],
+      "forbidden": [
+        "15 euros"
+      ],
+      "scope": null,
+      "correct": true,
+      "abstained": false,
+      "answer": "The processing fee is 45 euros. [[1]]",
+      "citations": [
+        "returns.md"
+      ]
+    },
+    {
+      "question": "What is the processing fee under rule RX-22?",
+      "expected": [],
+      "forbidden": [],
+      "scope": null,
+      "correct": true,
+      "abstained": true,
+      "answer": "I couldn't find enough supporting evidence in your uploaded documents.",
+      "citations": []
+    },
+    {
+      "question": "What is the processing fee under rule RX-99?",
+      "expected": [],
+      "forbidden": [],
+      "scope": null,
+      "correct": true,
+      "abstained": true,
+      "answer": "I couldn't find enough supporting evidence in your uploaded documents.",
+      "citations": []
+    },
+    {
+      "question": "What is the return period for RX‑21?",
+      "expected": [
+        "30 days"
+      ],
+      "forbidden": [
+        "90 days"
+      ],
+      "scope": null,
+      "correct": true,
+      "abstained": false,
+      "answer": "Rule RX-21 permits returns within 30 days. [[1]]",
+      "citations": [
+        "returns.md"
+      ]
+    },
+    {
+      "question": "What is the amount for order PO-507?",
+      "expected": [
+        "1250"
+      ],
+      "forbidden": [
+        "8100"
+      ],
+      "scope": null,
+      "correct": true,
+      "abstained": false,
+      "answer": "Row 2: Order: PO-507; Customer: Rowan; Amount: 1250; Status: Pending. [[1]]",
+      "citations": [
+        "orders.csv"
+      ]
+    },
+    {
+      "question": "What is the status of PO-5070?",
+      "expected": [
+        "Paid"
+      ],
+      "forbidden": [
+        "Pending"
+      ],
+      "scope": null,
+      "correct": true,
+      "abstained": false,
+      "answer": "Row 3: Order: PO-5070; Customer: Meera; Amount: 8100; Status: Paid. [[1]]",
+      "citations": [
+        "orders.csv"
+      ]
+    },
+    {
+      "question": "What is the status of PO-509?",
+      "expected": [],
+      "forbidden": [],
+      "scope": null,
+      "correct": true,
+      "abstained": true,
+      "answer": "I couldn't find enough supporting evidence in your uploaded documents.",
+      "citations": []
+    },
+    {
+      "question": "Where is the Juniper Office?",
+      "expected": [
+        "Kochi"
+      ],
+      "forbidden": [
+        "Surat"
+      ],
+      "scope": null,
+      "correct": true,
+      "abstained": false,
+      "answer": "The Juniper Office is located in Kochi, India. [[1]]",
+      "citations": [
+        "offices.txt"
+      ]
+    },
+    {
+      "question": "Who is the director of the Cedar Office?",
+      "expected": [
+        "Arun Patel"
+      ],
+      "forbidden": [
+        "Neha Rao"
+      ],
+      "scope": null,
+      "correct": true,
+      "abstained": false,
+      "answer": "The Cedar Office director is Arun Patel. [[1]]",
+      "citations": [
+        "offices.txt"
+      ]
+    },
+    {
+      "question": "When did the Juniper Office open?",
+      "expected": [
+        "April 2022"
+      ],
+      "forbidden": [
+        "July 2024"
+      ],
+      "scope": null,
+      "correct": true,
+      "abstained": false,
+      "answer": "The Juniper Office opened in April 2022. [[1]]",
+      "citations": [
+        "offices.txt"
+      ]
+    },
+    {
+      "question": "Where is the Juniper Office and who is its director?",
+      "expected": [
+        "Kochi",
+        "Neha Rao"
+      ],
+      "forbidden": [
+        "Surat",
+        "Arun Patel"
+      ],
+      "scope": null,
+      "correct": true,
+      "abstained": false,
+      "answer": "**Where is the Juniper Office?**\nThe Juniper Office is located in Kochi, India. [[1]]\n\n**who is its director?**\nThe Juniper Office director is Neha Rao. [[1]]",
+      "citations": [
+        "offices.txt"
+      ]
+    },
+    {
+      "question": "How many employees does the Cedar Office have?",
+      "expected": [],
+      "forbidden": [],
+      "scope": null,
+      "correct": true,
+      "abstained": true,
+      "answer": "I couldn't find enough supporting evidence in your uploaded documents.",
+      "citations": []
+    },
+    {
+      "question": "What is the fax number of the Juniper Office?",
+      "expected": [],
+      "forbidden": [],
+      "scope": null,
+      "correct": true,
+      "abstained": true,
+      "answer": "I couldn't find enough supporting evidence in your uploaded documents.",
+      "citations": []
+    },
+    {
+      "question": "What is the address of the \"Blue Gate\" depot?",
+      "expected": [
+        "72 River Street"
+      ],
+      "forbidden": [
+        "18 Hill Street"
+      ],
+      "scope": null,
+      "correct": true,
+      "abstained": false,
+      "answer": "The delivery address for the “Blue Gate” depot is 72 River Street. [[1]]",
+      "citations": [
+        "manual.txt"
+      ]
+    },
+    {
+      "question": "What is the address of the \"Blue Sky\" depot?",
+      "expected": [],
+      "forbidden": [],
+      "scope": null,
+      "correct": true,
+      "abstained": true,
+      "answer": "I couldn't find enough supporting evidence in your uploaded documents.",
+      "citations": []
+    },
+    {
+      "question": "When does the Zürich branch close?",
+      "expected": [
+        "18:30"
+      ],
+      "forbidden": [
+        "16:00",
+        "23:00"
+      ],
+      "scope": null,
+      "correct": true,
+      "abstained": false,
+      "answer": "The Zürich branch closes at 18:30. [[1]]",
+      "citations": [
+        "manual.txt"
+      ]
+    },
+    {
+      "question": "When does the Malmö branch close?",
+      "expected": [
+        "16:00"
+      ],
+      "forbidden": [
+        "18:30"
+      ],
+      "scope": null,
+      "correct": true,
+      "abstained": false,
+      "answer": "The Malmö branch closes at 16:00. [[1]]",
+      "citations": [
+        "manual.txt"
+      ]
+    },
+    {
+      "question": "What is shortcut #1?",
+      "expected": [
+        "Open a new file"
+      ],
+      "forbidden": [
+        "Replace selected text"
+      ],
+      "scope": "guide.txt",
+      "correct": true,
+      "abstained": false,
+      "answer": "**1 matching shortcut**\n\n### Files\n- **Shortcut #1** Open a new file Press Control N to open a new file. [[1]]",
+      "citations": [
+        "guide.txt"
+      ]
+    },
+    {
+      "question": "List all shortcuts",
+      "expected": [
+        "Open a new file",
+        "Replace selected text",
+        "Export a file"
+      ],
+      "forbidden": [],
+      "scope": "guide.txt",
+      "correct": true,
+      "abstained": false,
+      "answer": "**3 matching shortcuts**\n\n### Files\n- **Shortcut #1** Open a new file [[1]]\n- **Shortcut #11** Export a file [[3]]\n\n### Editing\n- **Shortcut #10** Replace selected text [[2]]",
+      "citations": [
+        "guide.txt",
+        "guide.txt",
+        "guide.txt"
+      ]
+    },
+    {
+      "question": "What is shortcut #9?",
+      "expected": [],
+      "forbidden": [],
+      "scope": "guide.txt",
+      "correct": true,
+      "abstained": true,
+      "answer": "I couldn't find that shortcut in the selected documents.",
+      "citations": []
+    },
+    {
+      "question": "Who manages the Amber Initiative?",
+      "expected": [
+        "Sofia Diaz"
+      ],
+      "forbidden": [
+        "Oscar Lee"
+      ],
+      "scope": null,
+      "correct": true,
+      "abstained": false,
+      "answer": "The Amber Initiative is managed by Sofia Diaz. [[1]]",
+      "citations": [
+        "programs.txt"
+      ]
+    },
+    {
+      "question": "In which city is the institute of the manager who manages the Amber Initiative based?",
+      "expected": [
+        "Lima",
+        "Sofia Diaz"
+      ],
+      "forbidden": [
+        "Quito"
+      ],
+      "scope": null,
+      "correct": true,
+      "abstained": false,
+      "answer": "The Amber Initiative is managed by Sofia Diaz. [[1]]\n\nSofia Diaz works at the Riverview Institute. [[2]] The Riverview Institute is based in Lima, Peru. [[2]]",
+      "citations": [
+        "programs.txt",
+        "staff.txt"
+      ]
+    },
+    {
+      "question": "Where is the Riverview Institute based?",
+      "expected": [],
+      "forbidden": [],
+      "scope": "programs.txt",
+      "correct": true,
+      "abstained": true,
+      "answer": "I couldn't find enough supporting evidence in your uploaded documents.",
+      "citations": []
+    }
+  ]
+}

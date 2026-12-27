@@ -1,0 +1,47 @@
+ADAPTIVE RAG 12  /  WINDOWS
+
+1. In the terminal running the previous app, press Ctrl+C. Leave the old
+   folder in place. Back up D:\adaptive-rag\backend\data while stopped.
+
+2. Extract the entire ZIP to D:\downlods\RAG-v12-Local. Make sure the
+   extracted folder contains START-OLLAMA.bat, backend and frontend.
+   Your existing Windows storage and model cache on D: are reused.
+   Old keys and profiles are ignored. No API key or Node.js is needed.
+
+3. Open Ollama. Then double-click START-OLLAMA.bat. Alternatively open
+   the extracted folder in VS Code and run this command in PowerShell.
+
+   .\START-OLLAMA.bat
+
+   The launcher selects the installed qwen2.5:3b model and opens the
+   available local address. Keep that terminal open. Use Ctrl+F5 once
+   if your browser shows an older interface. For document retrieval
+   without Ollama, run .\start-app.bat with the supplied defaults.
+
+   On a fresh machine use 64-bit Python 3.12. Initial package and model
+   downloads need internet access and free space. If you need Qwen and
+   ollama list does not show it, install it with ollama pull qwen2.5:3b.
+
+QUICK CHECK
+
+Use + to upload test-files\atlas.txt. Once indexed, choose it in All
+documents. The switch at the bottom of the sidebar controls whether
+the app offers general answers. Start a new chat for each check.
+
+  What is Atlas?                  Expect a source you can open.
+  What is the ratio?              Expect a clarification.
+  What is the capital of Japan?   Expect a choice with fallback on.
+
+Only the Yes button approves general knowledge for this question.
+Search again searches the same files more widely. Cancel keeps the
+document result. Use Research details to inspect the model and source
+of an answer. General answers have no document citations.
+
+Open Document chat at the top left for Deep search or Calculator.
+Use Ctrl+K to search recent chat titles. The three dots beside a title
+let you rename or delete it. To reuse a cited answer, click the bookmark
+below it, then open Saved context in a new chat.
+
+PDFs and image text are indexed locally. For a page, select the PDF and
+ask "Summarize page 4." Live web search and cloud image analysis have
+been removed. See TESTING.txt and TEST-GUIDE.html for further checks.

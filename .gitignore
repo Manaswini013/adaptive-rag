@@ -1,0 +1,39 @@
+# Secrets
+.env
+*.env
+!.env.example
+*.dpapi
+
+# Private uploads, indexes and databases
+backend/data/
+*.sqlite3
+*.sqlite3-*
+chroma/
+
+# Generated evaluation indexes (results/ are kept on purpose)
+backend/eval/runs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# App-specific Windows download caches and temporary files
+/.cache/
+
+# Private test resources and outputs
+/test-files/
+/reports/
+/TEST-GUIDE.html

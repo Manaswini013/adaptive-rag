@@ -1,0 +1,7 @@
+baseline,description,questions,accuracy,answerable_accuracy,abstention_accuracy,false_answer_rate_on_unanswerable,abstention_rate_on_answerable,recall@5,mrr,evidence_completeness,citation_precision,citation_coverage,unsupported_claim_rate,duplicate_rate_raw,avg_chunks_retrieved,avg_rounds,avg_retrieval_ms,p50_total_ms,avg_cost_units,external_api_calls,estimated_api_cost_usd
+B1_vector_no_overlap,"Vector-only retrieval, chunks without overlap",35,0.6857,0.6207,1.0,0.0,0.2414,0.9828,0.9368,0.9828,0.9318,0.9318,0.0,0.0,5.0,1.0,6.6086,8.35,1.0,0,0.0
+B2_vector_overlap,"Vector-only retrieval, overlapping chunks",35,0.6571,0.5862,1.0,0.0,0.2759,0.9828,0.9368,0.9828,0.9286,0.9286,0.0,0.024,5.0,1.0,6.3714,7.93,1.0,0,0.0
+B3_hybrid,Hybrid vector + BM25 (reciprocal rank fusion),35,0.6857,0.6207,1.0,0.0,0.2759,1.0,0.9598,1.0,0.9286,0.9524,0.0,0.0222,5.0,1.0,6.2971,7.78,2.0,0,0.0
+B4_context_expanded,Hybrid + selective context expansion over logical groups,35,0.6857,0.6207,1.0,0.0,0.2759,1.0,0.9598,1.0,0.9286,0.9524,0.0,0.026,5.0857,2.0,13.3229,14.57,3.0,0,0.0
+B5_graph_always,Always-on graph multi-hop (hybrid + expansion + graph every time),35,0.6857,0.6207,1.0,0.0,0.2759,1.0,0.9598,1.0,0.9286,0.9524,0.0,0.029,6.2286,3.0,19.8914,21.22,6.0,0,0.0
+B6_adaptive,Cost-aware adaptive router with context expansion (proposed),35,0.6857,0.6207,1.0,0.0,0.2759,0.9828,0.954,0.9828,1.0,0.9762,0.0,0.0193,4.4286,1.9714,17.0086,11.88,3.0286,0,0.0

@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=8
+reportlab>=4.0   # only needed to regenerate the evaluation PDF
+xlwt>=1.3        # tests: creates a real .xls file
+rank-bm25==0.2.2 # tests: proves the built-in BM25 index scores exactly like the reference library
